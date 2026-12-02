@@ -163,7 +163,7 @@ public class Narrator extends APerson implements ISail, IStrive, IDig, IPlace, I
 
     @Override
     public int hashCode() {
-        return Objects.hash(getName(), getStrength(), aspiration, resolve);
+        return Objects.hash(getName(), getStrength(), aspiration, resolve, convinced, undertaking);
     }
     @Override
     public boolean equals(Object o) {

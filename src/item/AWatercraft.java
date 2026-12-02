@@ -68,7 +68,7 @@ public abstract class AWatercraft implements Movable {
 
     @Override
     public int hashCode() {
-        return Objects.hash(weight, distanceToWater, clearance);
+        return Objects.hash(weight, distanceToWater, clearance, state, waterBody);
     }
     @Override
     public boolean equals(Object o) {
