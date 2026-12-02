@@ -7,13 +7,13 @@ import exception.ObstacleException;
 import item.Diggable;
 import item.Movable;
 import item.Placeable;
-import item.Watercraft;
+import item.AWatercraft;
 
 import java.util.ArrayList;
 import java.util.Objects;
 import java.util.Random;
 
-public class Narrator extends Person implements Sailor, Striving, Digger, Placer, Mover {
+public class Narrator extends APerson implements ISail, IStrive, IDig, IPlace, IMove {
     private int resolve;
     private int aspiration;
     private boolean convinced;
@@ -94,17 +94,17 @@ public class Narrator extends Person implements Sailor, Striving, Digger, Placer
     }
 
     @Override
-    public void place(Placeable item, Watercraft target) throws ObstacleException {
+    public void place(Placeable item, AWatercraft target) throws ObstacleException {
         item.placeOn(target, force());
     }
 
     @Override
-    public void launch(Watercraft craft, WaterBody water) throws ObstacleException {
+    public void launch(AWatercraft craft, WaterBody water) throws ObstacleException {
         craft.launch(water);
     }
 
     @Override
-    public void setOut(Watercraft craft) throws IllegalStateException {
+    public void setOut(AWatercraft craft) throws IllegalStateException {
         if (craft.getState() != WatercraftState.AFLOAT) {
             throw new IllegalStateException("Шлюпка не на воде, пуститься в океан нельзя");
         }

@@ -6,7 +6,7 @@ import exception.ObstacleException;
 
 import java.util.Random;
 
-public class Boat extends Watercraft {
+public class Boat extends AWatercraft {
 
     public Boat(int weight, int distanceToWater) {
         super(weight, distanceToWater);

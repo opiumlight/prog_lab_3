@@ -3,7 +3,7 @@ package character;
 import enums.WaterBody;
 import exception.ObstacleException;
 
-public interface Striving {
+public interface IStrive {
     WaterBody goal();
     int intensity();
     void faceObstacle(ObstacleException e);

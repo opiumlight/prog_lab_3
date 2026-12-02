@@ -7,7 +7,7 @@ import exception.ObstacleException;
 import java.util.ArrayList;
 import java.util.Objects;
 
-public abstract class Watercraft implements Movable {
+public abstract class AWatercraft implements Movable {
     private final int weight;
     private int distanceToWater;
     private int clearance;
@@ -15,7 +15,7 @@ public abstract class Watercraft implements Movable {
     private WaterBody waterBody;
     private ArrayList<Placeable> aids;
 
-    public Watercraft(int weight, int distanceToWater) {
+    public AWatercraft(int weight, int distanceToWater) {
         this.weight = weight;
         this.distanceToWater = distanceToWater;
         this.state = WatercraftState.UPRIGHT;
@@ -72,7 +72,7 @@ public abstract class Watercraft implements Movable {
     }
     @Override
     public boolean equals(Object o) {
-        if (!(o instanceof Watercraft w)) {
+        if (!(o instanceof AWatercraft w)) {
             return false;
         }
         return weight == w.weight && distanceToWater == w.distanceToWater && clearance == w.clearance && state == w.state && waterBody == w.waterBody;

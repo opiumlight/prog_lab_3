@@ -2,11 +2,11 @@ package character;
 
 import java.util.Objects;
 
-public abstract class Person {
+public abstract class APerson {
     private final String name;
     private final int strength;
 
-    public Person(String name, int strength) {
+    public APerson(String name, int strength) {
         this.name = name;
         this.strength = strength;
     }
@@ -28,7 +28,7 @@ public abstract class Person {
     }
     @Override
     public boolean equals(Object o) {
-        if (!(o instanceof Person p)) {
+        if (!(o instanceof APerson p)) {
             return false;
         }
         return this.name.equals(p.name) && this.strength == p.strength;

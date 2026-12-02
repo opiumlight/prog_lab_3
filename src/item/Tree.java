@@ -42,7 +42,7 @@ public class Tree {
         }
 
         @Override
-        public void placeOn(Watercraft target, int force) throws ObstacleException {
+        public void placeOn(AWatercraft target, int force) throws ObstacleException {
             shift(force);
             target.addAid(this);
             System.out.printf("Под шлюпку подложен обрубок дерева (на дереве осталось %d).%n", logsLeft);

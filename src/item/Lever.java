@@ -14,7 +14,7 @@ public class Lever implements Placeable {
     }
 
     @Override
-    public void placeOn(Watercraft target, int force) throws ObstacleException {
+    public void placeOn(AWatercraft target, int force) throws ObstacleException {
         if (target.getClearance() < this.thickness) {
             throw new ObstacleException("Зазор под шлюпкой", thickness, target.getClearance());
         }

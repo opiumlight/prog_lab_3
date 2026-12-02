@@ -2,6 +2,6 @@ package character;
 
 import item.Diggable;
 
-public interface Digger {
+public interface IDig {
     void dig(Diggable ground);
 }
